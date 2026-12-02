@@ -52,3 +52,15 @@ paths:
       responses:
         "200":
           description: OK
+  "/ledgers/{id}/entries":
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      summary: "List the entries of a ledger"
+      responses:
+        "200":
+          description: OK
